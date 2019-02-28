@@ -8,11 +8,11 @@
 * Node/Express
 * socket.io
 
-## DB
+### DB
 
 * MongoDB
 * Mongoose
 
-## API
+### API
 
 * GraphQL?
