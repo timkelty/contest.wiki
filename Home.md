@@ -1,3 +1,3 @@
-Documentation for Contest.
+Documentation for all things Contest.
 
-Use it!
+[[/img/contest.jpg|Win!]]
